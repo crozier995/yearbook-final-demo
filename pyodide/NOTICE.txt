@@ -1,0 +1,2 @@
+Pyodide 0.29.3 — source: https://github.com/pyodide/pyodide/tree/0.29.3
+CPython 3.13.2 — source: https://github.com/python/cpython/tree/v3.13.2
